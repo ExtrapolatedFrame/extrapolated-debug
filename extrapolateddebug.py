@@ -8,6 +8,7 @@ class debug:
 
     @classmethod
     def init(cls, enabled=True, show_timestamps=True, show_debug_text=True):
+        """Initalise Extrapolated-Debug to prevent any errors at runtime."""
         cls.initialised = True
 
         cls.enabled = enabled
@@ -21,6 +22,7 @@ class debug:
 
     @classmethod
     def warn(cls, message, color_rgb=(255,0,0), suffix="WARN", indicator="!", show_timestamp=None, important=True):
+        """Simple warn function, default color is red."""
         cls.ignore_me_check_initialisation()
 
         if not cls.enabled:
@@ -39,6 +41,7 @@ class debug:
 
     @classmethod
     def info(cls, message, color_rgb=(255,255,0), suffix="INFO", indicator="i", show_timestamp=None, important=False): 
+        """Simple info function, default color is yellow."""
         cls.ignore_me_check_initialisation()
       
         if not cls.enabled:
@@ -57,6 +60,7 @@ class debug:
 
     @classmethod
     def divider(cls, title="", color_rgb=(255,255,255), dividing_letter="=", divider_length=50, end_caps=("|","|"), indicator=""):
+        """Simple divider to easily separate different sections of the code."""
         cls.ignore_me_check_initialisation()
      
         r,g,b = color_rgb
