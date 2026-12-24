@@ -1,4 +1,6 @@
 # extrapolateddebug.py
+# https://github.com/ExtrapolatedFrame/extrapolated-debug
+
 from datetime import datetime
 
 class debug:
@@ -15,7 +17,7 @@ class debug:
     @classmethod
     def ignore_me_check_initialisation(cls):
         if not cls.initialised:
-            raise RuntimeError("extrapolated debug needs initialisation; read the github for correct usage")
+            raise RuntimeError("extrapolated debug needs initialisation; read the github for correct usage! https://github.com/ExtrapolatedFrame/extrapolated-debug")
 
     @classmethod
     def warn(cls, message, color_rgb=(255,0,0), suffix="WARN", indicator="!", show_timestamp=None, important=True):
